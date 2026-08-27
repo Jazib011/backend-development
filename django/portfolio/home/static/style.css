@@ -1,0 +1,84 @@
+.carousel-item img{
+width: 100%;
+height: 400px;
+object-fit: cover;
+margin-top: 50px;
+}
+.text-center{
+    color: aliceblue;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.row{
+    padding-left: 80px;
+}
+
+body{
+    background-color: #0F172A;
+    color: aliceblue;
+    
+}
+.card{
+    background-color: #1E293B;
+    color: #D1D5DB;
+}
+.video-title{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+/* .footer{
+    margin-top: 100px;
+    padding: 60px 20px 20px;
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(0,255, 136, 0.15);
+}
+.footer{
+    margin-top: 100px;
+    background: rgba(255, 255, 255, 0.02);
+    border-top: 1px solid rgba(0, 255, 136, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.footer-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 40px;
+    padding: 60px 20px;
+}
+
+.footer h4{
+    margin-bottom: 10px;
+    color: #e5e7eb;
+}
+.footer p,
+.footer li{
+    color: #9ca3af;
+    font-size: 0.9rem;
+}
+
+.footer ul{
+    list-style: none;
+    padding: 0;
+}
+.footer ul li{
+    margin: 6px 0;
+}
+.footer a{
+    text-decoration: none;
+    color: #9ca3af;
+    transition: 0.2s;
+}
+.footer a:hover{
+    color: #00ff88;
+}
+.footer-bottom{
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid rgba(0, 255, 136, 0.1);
+    font-size: 0.8rem;
+} */
+.footer-style{
+margin-top: 100px !important;
+}
+/* <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel"> */

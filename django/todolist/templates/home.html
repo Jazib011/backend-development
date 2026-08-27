@@ -1,0 +1,135 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+Add a Task
+{% endblock title %}
+{% block body %}
+<div class="container py-5">
+    <!-- Alert -->
+     {% if messages %}
+        {% for message in messages %}
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <strong>Success!</strong>{{ message}}
+            <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="alert"
+                    aria-label="Close">
+                </button>
+        </div>
+        {% endfor %}
+     {% endif %}   
+    <div class="row justify-content-center">
+
+        <div class="col-lg-7 col-md-9">
+
+            <!-- Form Card -->
+            <div class="card border-0 shadow-lg rounded-4">
+
+                <div class="card-body p-4 p-md-5">
+
+                    <!-- Header -->
+                    <div class="text-center mb-4">
+
+                        <div class="bg-primary bg-opacity-10
+                                    text-primary rounded-circle
+                                    d-inline-flex align-items-center
+                                    justify-content-center mb-3"
+                             style="width: 60px; height: 60px;">
+
+                            <i class="bi bi-check2-square fs-3"></i>
+
+                        </div>
+
+                        <h2 class="fw-bold mb-2">
+                            Create a New Task
+                        </h2>
+
+                        <p class="text-secondary mb-0">
+                            Add something you want to accomplish.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Task Form -->
+                    <form method="POST">
+
+                        {% csrf_token %}
+
+                        <!-- Task Title -->
+                        <div class="mb-4">
+
+                            <label for="tasktitle"
+                                   class="form-label fw-semibold">
+
+                                Task Title
+
+                            </label>
+
+                            <input type="text"
+                                   class="form-control form-control-lg"
+                                   id="tasktitle"
+                                   name="title"
+                                   placeholder="e.g. Finish Django project"
+                                   required>
+
+                        </div>
+
+
+                        <!-- Task Description -->
+                        <div class="mb-4">
+
+                            <label for="taskDescription"
+                                   class="form-label fw-semibold">
+
+                                Task Description
+
+                            </label>
+
+                            <textarea class="form-control"
+                                      id="taskDescription"
+                                      name="description"
+                                      rows="6"
+                                      placeholder="Describe what you need to accomplish..."
+                                      required></textarea>
+
+                            <div class="form-text">
+                                Add some details so you know exactly what needs to be done.
+                            </div>
+
+                        </div>
+
+
+                        <!-- Buttons -->
+                        <div class="d-flex gap-2 justify-content-end">
+
+                            <a href="/tasks"
+                               class="btn btn-light border px-4">
+
+                                Cancel
+
+                            </a>
+
+                            <button type="submit"
+                                    class="btn btn-primary px-4">
+
+                                <i class="bi bi-plus-lg me-1"></i>
+                                Create Task
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+{% endblock body %}

@@ -1,0 +1,385 @@
+{% extends "base.html" %}
+
+{% block title %}
+    About | Todo
+{% endblock title %}
+
+{% block body %}
+
+<!-- Hero Section -->
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <!-- Text -->
+            <div class="col-lg-6">
+
+                <span class="badge text-bg-primary mb-3 px-3 py-2">
+                    About Todo
+                </span>
+
+                <h1 class="display-5 fw-bold mb-4">
+                    Simple tasks.
+                    <span class="text-primary">
+                        Better productivity.
+                    </span>
+                </h1>
+
+                <p class="lead text-secondary mb-4">
+                    Todo is a simple task management application designed
+                    to help you organize your work, stay focused, and
+                    get things done without unnecessary complexity.
+                </p>
+
+                <p class="text-secondary">
+                    Create tasks, keep track of what needs to be done,
+                    and mark your work as completed. Everything you need
+                    to stay organized in one simple place.
+                </p>
+
+                <div class="mt-4">
+
+                    <a href="/tasks"
+                       class="btn btn-primary btn-lg px-4 me-2">
+
+                        <i class="bi bi-check2-square me-2"></i>
+                        View My Tasks
+
+                    </a>
+
+                    <a href="/contact"
+                       class="btn btn-outline-dark btn-lg px-4">
+
+                        Contact Us
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Illustration / Card -->
+            <div class="col-lg-6">
+
+                <div class="card border-0 shadow-lg rounded-4">
+
+                    <div class="card-body p-4 p-md-5">
+
+                        <div class="d-flex align-items-center mb-4">
+
+                            <div class="bg-primary bg-opacity-10
+                                        text-primary rounded-3 p-3 me-3">
+
+                                <i class="bi bi-check2-square fs-2"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4 class="fw-bold mb-1">
+                                    Stay Organized
+                                </h4>
+
+                                <p class="text-secondary mb-0">
+                                    One task at a time.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Fake Task -->
+                        <div class="border rounded-3 p-3 mb-3">
+
+                            <div class="d-flex align-items-center">
+
+                                <i class="bi bi-check-circle-fill
+                                          text-success fs-5 me-3"></i>
+
+                                <div>
+
+                                    <h6 class="mb-1 text-decoration-line-through">
+                                        Finish Django project
+                                    </h6>
+
+                                    <small class="text-secondary">
+                                        Completed
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Fake Task -->
+                        <div class="border rounded-3 p-3 mb-3">
+
+                            <div class="d-flex align-items-center">
+
+                                <i class="bi bi-circle
+                                          text-secondary fs-5 me-3"></i>
+
+                                <div>
+
+                                    <h6 class="mb-1">
+                                        Learn Django ORM
+                                    </h6>
+
+                                    <small class="text-secondary">
+                                        In progress
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Fake Task -->
+                        <div class="border rounded-3 p-3">
+
+                            <div class="d-flex align-items-center">
+
+                                <i class="bi bi-circle
+                                          text-secondary fs-5 me-3"></i>
+
+                                <div>
+
+                                    <h6 class="mb-1">
+                                        Build something awesome
+                                    </h6>
+
+                                    <small class="text-secondary">
+                                        Pending
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Features -->
+<section class="bg-light py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold">
+                Everything you need
+            </h2>
+
+            <p class="text-secondary">
+                Simple tools to keep your work organized.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- Feature 1 -->
+            <div class="col-md-4">
+
+                <div class="card border-0 shadow-sm rounded-4 h-100">
+
+                    <div class="card-body p-4 text-center">
+
+                        <div class="bg-primary bg-opacity-10
+                                    text-primary rounded-circle
+                                    d-inline-flex align-items-center
+                                    justify-content-center mb-3"
+                             style="width: 60px; height: 60px;">
+
+                            <i class="bi bi-plus-lg fs-4"></i>
+
+                        </div>
+
+                        <h5 class="fw-bold">
+                            Create Tasks
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            Quickly create tasks with a title
+                            and detailed description.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Feature 2 -->
+            <div class="col-md-4">
+
+                <div class="card border-0 shadow-sm rounded-4 h-100">
+
+                    <div class="card-body p-4 text-center">
+
+                        <div class="bg-primary bg-opacity-10
+                                    text-primary rounded-circle
+                                    d-inline-flex align-items-center
+                                    justify-content-center mb-3"
+                             style="width: 60px; height: 60px;">
+
+                            <i class="bi bi-list-check fs-4"></i>
+
+                        </div>
+
+                        <h5 class="fw-bold">
+                            Manage Tasks
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            View, update, and organize your tasks
+                            from one convenient dashboard.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Feature 3 -->
+            <div class="col-md-4">
+
+                <div class="card border-0 shadow-sm rounded-4 h-100">
+
+                    <div class="card-body p-4 text-center">
+
+                        <div class="bg-primary bg-opacity-10
+                                    text-primary rounded-circle
+                                    d-inline-flex align-items-center
+                                    justify-content-center mb-3"
+                             style="width: 60px; height: 60px;">
+
+                            <i class="bi bi-check-lg fs-4"></i>
+
+                        </div>
+
+                        <h5 class="fw-bold">
+                            Get Things Done
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            Mark tasks as completed and keep track
+                            of your progress.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Technology Section -->
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row justify-content-center text-center">
+
+            <div class="col-lg-8">
+
+                <h2 class="fw-bold mb-3">
+                    Built with Django
+                </h2>
+
+                <p class="text-secondary mb-4">
+                    Todo is built using Django and Bootstrap,
+                    combining a powerful Python backend with
+                    a clean and responsive user interface.
+                </p>
+
+                <div class="d-flex justify-content-center
+                            flex-wrap gap-2">
+
+                    <span class="badge text-bg-dark px-3 py-2">
+                        Python
+                    </span>
+
+                    <span class="badge text-bg-success px-3 py-2">
+                        Django
+                    </span>
+
+                    <span class="badge text-bg-primary px-3 py-2">
+                        Bootstrap
+                    </span>
+
+                    <span class="badge text-bg-secondary px-3 py-2">
+                        SQLite
+                    </span>
+
+                    <span class="badge text-bg-info px-3 py-2">
+                        HTML
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="bg-dark text-light py-5">
+
+    <div class="container text-center">
+
+        <h2 class="fw-bold mb-3">
+            Ready to get organized?
+        </h2>
+
+        <p class="text-secondary mb-4">
+            Start creating tasks and take control of your day.
+        </p>
+
+        <a href="/tasks"
+           class="btn btn-primary btn-lg px-5">
+
+            Get Started
+            <i class="bi bi-arrow-right ms-2"></i>
+
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock body %}
